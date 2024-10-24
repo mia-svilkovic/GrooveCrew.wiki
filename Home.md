@@ -1,16 +1,10 @@
-> Dobrodošli na Programsko-inzenjerstvo wiki!
->
-> U nastavku se nalazi predložak dokumentacije pisane u Wiki.
->
-> Izmijenite predložak tako da odgovara vašim zadacima.
-
 # Programsko inženjerstvo ak.god 2023./2024
 
-# Naziv projekta
+# VinylSwap
 
-##### Grupa: <G07.1>
+##### Grupa: <G16.3>
 
-##### Tim:
+##### Tim: GrooveCrew
 
 > kao na Readme.md
 
