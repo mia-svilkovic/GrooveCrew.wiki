@@ -1,4 +1,4 @@
-# Programsko inženjerstvo ak.god 2023./2024
+# Programsko inženjerstvo ak.god 2024./2025
 
 # VinylSwap
 
