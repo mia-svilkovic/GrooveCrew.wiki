@@ -1,11 +1,13 @@
 # Programsko inženjerstvo ak.god 2024./2025
 
+## Sveučilište u Zagrebu
+
+## Fakultet elektrotehnike i računarstva
+
 # VinylSwap
 
-##### Grupa: <G16.3>
+##### Tim: <TG16.3>
 
-##### Tim: GrooveCrew
-
-> kao na Readme.md
+##### GrooveCrew
 
 ##### Nastavnik: Vlado Sruk
