@@ -59,6 +59,8 @@ U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja prema predlo�
 - Prisustvovali: A.Macan, M.Svilković, M.Kliček, F.Marković, K.Peršić, T.Šegvić, A.Ružić
 - Teme sastanka:
   > - dogovor oko budećeg rada
+  > - osmislili plan rada
+  > - napravili osvrt predhodnog ciklusa i razmatrali što možemo popraviti
 
 # Plan rada
 ![Plan rada tablica](https://github.com/mia-svilkovic/GrooveCrew/blob/devdoc/dokumentacija/plan%20rada/tablicni_prikaz.png)
