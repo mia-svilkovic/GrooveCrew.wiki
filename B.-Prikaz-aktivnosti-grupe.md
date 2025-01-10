@@ -54,6 +54,12 @@ U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja prema predlo�
 - Teme sastanka:
   > - dogovor oko povezivanja reacta s backendom
 
+7. sastanak
+- Datum: 9. prosinac 2024.
+- Prisustvovali: A.Macan, M.Svilković, M.Kliček, F.Marković, K.Peršić, T.Šegvić, A.Ružić
+- Teme sastanka:
+  > - dogovor oko budećeg rada
+
 # Plan rada
 ![Plan rada tablica](https://github.com/mia-svilkovic/GrooveCrew/blob/devdoc/dokumentacija/plan%20rada/tablicni_prikaz.png)
 
@@ -101,7 +107,5 @@ za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Reposito
 na stavku Contributors.
 
 # Kjučni izazovi i rješenja
-
-- Zaključno
-- Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-- Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+- Izazov: Nedostatak znanja među grupom
+- Rješenje: Članovi s iskustvom su uputili i preporučili literaturu gdje se mogu naučit stvari.
