@@ -63,10 +63,13 @@ U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja prema predlo�
   > - napravili osvrt predhodnog ciklusa i razmatrali što možemo popraviti
 
 # Plan rada
+## Prva faza projekta
+
 ![Plan rada tablica](https://github.com/mia-svilkovic/GrooveCrew/blob/devdoc/dokumentacija/plan%20rada/tablicni_prikaz.png)
 
 ![Plan rada gantagram](https://github.com/mia-svilkovic/GrooveCrew/blob/devdoc/dokumentacija/plan%20rada/gantt_prikaz.png)
 
+## Druga faza projekta
 
 # Tablica aktivnosti
 - Doprinosi tima navedeni su u satima po članovima tima po aktivnostima.
