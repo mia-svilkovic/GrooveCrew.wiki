@@ -26,7 +26,7 @@ Prvi ciklus
 |  0.12.2 | Dodan izvještaj | Mia Svilković | 13.11.2024. |
 Drugi ciklus
 |  1.1 | Dodan dijagram razmještaja | Marko Kliček | 16.1.2025. |
-|  1.2 | Ažuriran plan rada i dodan gant | Mia Svilković | 21.1.2025. |
+|  1.2 | Napravljen novi plan rada i dodan gant | Mia Svilković | 21.1.2025. |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
