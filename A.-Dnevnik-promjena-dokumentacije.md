@@ -6,7 +6,8 @@
 |  1.3 | Dodane datoteke slika sučelja sličnih sustava | Antonio Macan | 31.10.2024. |
 |   | a | ime | datum |
 |   | a | ime | datum |
-
+|   | a | ime | datum |
+|   | a | ime | datum |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
