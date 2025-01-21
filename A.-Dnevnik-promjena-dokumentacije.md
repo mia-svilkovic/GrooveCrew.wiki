@@ -1,6 +1,6 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
-# Prvi ciklus
+Prvi ciklus
 |  0.1 | Napravljen predložak | Antonio Macan | 31.10.2024. |
 |  0.2.1 | Dodane datoteke vezane uz ER dijagram i relacijsku shemu baze  | Antonio Macan | 31.10.2024. |
 |  0.2.2 | Dodane datoteke vezane uz arhitekturu sustava | Antonio Macan | 31.10.2024. |
@@ -24,7 +24,7 @@
 |  0.11 | Dodani dijagrami razreda | Antonio Macan | 13.11.2024. |
 |  0.12.1 | Izrađen plan rada | Mia Svilković | 13.11.2024. |
 |  0.12.2 | Dodan izvještaj | Mia Svilković | 13.11.2024. |
-# Drugi ciklus
+Drugi ciklus
 |  1.1 | Dodan dijagram razmještaja | Marko Kliček | 16.1.2025. |
 |  1.2 | Ažuriran plan rada i dodan gant | Mia Svilković | 21.1.2025. |
 
