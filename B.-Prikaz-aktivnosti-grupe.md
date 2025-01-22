@@ -118,6 +118,6 @@ na stavku Contributors.
 - Izazov: Nedostatak znanja među grupom
 - Rješenje: Članovi s iskustvom su uputili i preporučili literaturu gdje se mogu naučit stvari.
 
-- Izazov: Loša raspodijela vremena
-- Rješenje: Zadavanje manjih ciljeva i češća kontrola napredka tima.
+- Izazov: Loša raspodjela vremena
+- Rješenje: Zadavanje manjih ciljeva i češća kontrola napretka tima.
 
