@@ -92,17 +92,17 @@ U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja prema predlo�
 |Dijagram stanja||||||||
 |Dijagram aktivnosti||||||||
 |Dijagram komponenti||||||||
-|Korištene tehnologije i alati||||||||
+|Korištene tehnologije i alati||||||5||
 |Ispitivanje programskog rješenja||||||||
 |Dijagram razmještaja|1|||||||
 |Upute za puštanje u pogon||||||||
 |Dnevnik sastajanja||||||1||
-|Zaključak i budući rad||||||||
+|Zaključak i budući rad||||||3||
 |Popis literature||||||||
 |Izrada aplikacije||||||||
 |Izrada dizajna|2|||||6||
 |Backend||||||||
-|Frontend|7|||||||
+|Frontend|7|||||4||
 |Deployment||||||||
 |Spajanje s bazom podataka||||||||
 |Izrada prezentacije||||||0.25||
@@ -117,3 +117,7 @@ na stavku Contributors.
 # Kjučni izazovi i rješenja
 - Izazov: Nedostatak znanja među grupom
 - Rješenje: Članovi s iskustvom su uputili i preporučili literaturu gdje se mogu naučit stvari.
+
+- Izazov: Loša raspodijela vremena
+- Rješenje: Zadavanje manjih ciljeva i češća kontrola napredka tima.
+
