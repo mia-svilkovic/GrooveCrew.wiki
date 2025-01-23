@@ -90,8 +90,8 @@ U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja prema predlo�
 |Baza podataka||||||||
 |Dijagram razreda||||||||
 |Dijagram stanja||||||||
-|Dijagram aktivnosti||||||||
-|Dijagram komponenti||||||||
+|Dijagram aktivnosti|||||2|||
+|Dijagram komponenti|||||1|||
 |Korištene tehnologije i alati||||||5||
 |Ispitivanje programskog rješenja||||||||
 |Dijagram razmještaja|1|||||||
