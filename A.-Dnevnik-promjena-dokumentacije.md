@@ -27,6 +27,8 @@ Prvi ciklus
 Drugi ciklus
 |  1.1 | Dodan dijagram razmještaja | Marko Kliček | 16.1.2025. |
 |  1.2 | Napravljen novi plan rada i dodan gant | Mia Svilković | 21.1.2025. |
+|  1.3 | Popravljeni dijagrami baze | Filip Marković | 22.1.2025. |
+|  1.4 | Dodan dijagram komponenti| Mia Svilković | 23.1.2025. |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
