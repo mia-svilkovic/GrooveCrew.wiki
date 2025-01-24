@@ -105,7 +105,7 @@ U ovom dijelu potrebno je redovito osvje≈æavati dnevnik sastajanja prema predlo≈
 |Frontend|7|||||4||
 |Deployment||||||||
 |Spajanje s bazom podataka||||||||
-|Izrada prezentacije||||||0.25||
+|Izrada prezentacije||||||1||
 
 # Dijagram pregleda promjena
 
