@@ -109,10 +109,8 @@ U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja prema predlo�
 
 # Dijagram pregleda promjena
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+![Dijagram pregleda promjena](https://github.com/mia-svilkovic/GrooveCrew/blob/master/dokumentacija/commits/Commits%20over%20time.png)
+
 
 # Kjučni izazovi i rješenja
 - Izazov: Nedostatak znanja među grupom
