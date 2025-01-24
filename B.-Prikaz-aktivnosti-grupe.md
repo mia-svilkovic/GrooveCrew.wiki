@@ -82,9 +82,9 @@ U ovom dijelu potrebno je redovito osvje≈æavati dnevnik sastajanja prema predlo≈
 |Upravljanje projektom||||||||
 |Opis projektnog zadatka||||||||
 |Funkcionalni zahtjevi||2||||2|2|
-|Opis pojedinih obrazaca||||||||
-|Dijagram obrazaca||||||||
-|Sekvencijski dijagrami||||||||
+|Opis pojedinih obrazaca|||||||1|
+|Dijagram obrazaca|||||||2|
+|Sekvencijski dijagrami|||||||3|
 |Opis ostalih zahtjeva||||||||
 |Arhitektura i dizajn sustava||||||||
 |Baza podataka||||||||
@@ -102,7 +102,7 @@ U ovom dijelu potrebno je redovito osvje≈æavati dnevnik sastajanja prema predlo≈
 |Izrada aplikacije||||||||
 |Izrada dizajna|2|||||6||
 |Backend||||||||
-|Frontend|7|||||4||
+|Frontend|7|||||4|70|
 |Deployment||||||||
 |Spajanje s bazom podataka||||||||
 |Izrada prezentacije||||||1||
