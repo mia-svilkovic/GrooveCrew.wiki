@@ -85,9 +85,9 @@ U ovom dijelu potrebno je redovito osvje≈æavati dnevnik sastajanja prema predlo≈
 |Opis pojedinih obrazaca|||||||1|
 |Dijagram obrazaca|||||||2|
 |Sekvencijski dijagrami|||||||3|
-|Opis ostalih zahtjeva||||||||
-|Arhitektura i dizajn sustava||||||||
-|Baza podataka||||||||
+|Opis ostalih zahtjeva||1||||||
+|Arhitektura i dizajn sustava||2||||||
+|Baza podataka||2||||||
 |Dijagram razreda||||||||
 |Dijagram stanja||||||||
 |Dijagram aktivnosti|||||2|||
@@ -101,7 +101,7 @@ U ovom dijelu potrebno je redovito osvje≈æavati dnevnik sastajanja prema predlo≈
 |Popis literature||||||||
 |Izrada aplikacije||||||||
 |Izrada dizajna|2|||||6||
-|Backend||||||||
+|Backend||80||||||
 |Frontend|7|||||4|70|
 |Deployment||||||||
 |Spajanje s bazom podataka||||||||
