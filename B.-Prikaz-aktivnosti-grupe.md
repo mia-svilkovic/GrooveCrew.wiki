@@ -103,7 +103,7 @@ U ovom dijelu potrebno je redovito osvje≈æavati dnevnik sastajanja prema predlo≈
 |Izrada dizajna|2|||||6||
 |Backend||80||||||
 |Frontend|7|||||4|70|
-|Deployment||||||||
+|Deployment||10||||||
 |Spajanje s bazom podataka||||||||
 |Izrada prezentacije||||||1||
 
