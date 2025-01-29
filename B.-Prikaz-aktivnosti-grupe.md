@@ -100,7 +100,7 @@ U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja prema predlo�
 |Zaključak i budući rad||||||3||
 |Popis literature||||||||
 |Izrada aplikacije||||||||
-|Izrada dizajna|2|||||6||
+|Izrada dizajna||||||6||
 |Backend||80||||||
 |Frontend||||||4|70|
 |Deployment||10||||||
