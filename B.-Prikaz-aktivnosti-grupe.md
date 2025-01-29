@@ -94,7 +94,7 @@ U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja prema predlo�
 |Dijagram komponenti|||||1|||
 |Korištene tehnologije i alati||||||5||
 |Ispitivanje programskog rješenja||||||||
-|Dijagram razmještaja|1|||||||
+|Dijagram razmještaja||||||||
 |Upute za puštanje u pogon||||||||
 |Dnevnik sastajanja||||||1||
 |Zaključak i budući rad||||||3||
@@ -102,7 +102,7 @@ U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja prema predlo�
 |Izrada aplikacije||||||||
 |Izrada dizajna|2|||||6||
 |Backend||80||||||
-|Frontend|7|||||4|70|
+|Frontend||||||4|70|
 |Deployment||10||||||
 |Spajanje s bazom podataka||||||||
 |Izrada prezentacije||||||1||
